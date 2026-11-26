@@ -38,22 +38,4 @@ export const projects: Project[] = [
     status: "Tool",
     href: "http://lucaznguyen.github.io/cv-generator",
   },
-  {
-    id: "fedatlas",
-    title: "FedAtlas",
-    context: "Shiny dashboard",
-    role: "Interactive federated learning atlas",
-    summary:
-      "An interactive visual analytics dashboard for mapping federated learning papers, countries, topics, citations, and GitHub implementations to reveal communities and research-to-code gaps.",
-    tags: [
-      "Federated Learning",
-      "Research-to-Code Mapping",
-      "Network Visualization",
-      "OpenAlex",
-      "GitHub",
-      "Shiny Dashboard",
-    ],
-    status: "Tool",
-    href: "https://lucaznguyen.shinyapps.io/fedatlas/",
-  },
 ];
