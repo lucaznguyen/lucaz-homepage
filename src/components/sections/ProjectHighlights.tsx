@@ -9,8 +9,8 @@ export function ProjectHighlights() {
     <section className="section bg-white">
       <SectionHeader
         eyebrow="/ Projects"
-        title="Tools, competition work, and research dashboards."
-        description="A compact project shelf for applied work and academic tooling."
+        title="Selected applied work and tools."
+        description="A competition project and a small tool for academic workflows."
         action={
           <ButtonLink href="/projects" variant="dark">
             View projects
