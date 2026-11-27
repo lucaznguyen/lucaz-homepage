@@ -17,7 +17,7 @@ export function ResearchVision() {
         ))}
       </div>
       <Reveal className="mx-auto mt-16 max-w-7xl px-5 sm:px-8 lg:px-10">
-        <div className="rounded-[2.5rem] bg-neutral-950 p-8 text-cream sm:p-10 lg:p-12">
+        <div className="interior-quote rounded-[2.5rem] bg-neutral-950 p-8 text-cream sm:p-10 lg:p-12">
           <p className="max-w-5xl text-balance font-serif text-4xl italic leading-tight sm:text-5xl lg:text-6xl">
             “Reliable AI is not only about a higher score. It is about what survives when clients, domains, tasks, and time disagree.”
           </p>

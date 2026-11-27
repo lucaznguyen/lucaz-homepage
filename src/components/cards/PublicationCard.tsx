@@ -12,7 +12,7 @@ export function PublicationCard({ publication, compact = false }: PublicationCar
   return (
     <article
       className={cn(
-        "group flex h-full flex-col rounded-[2rem] border border-neutral-950/10 bg-white/70 p-6 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-vin-red/30 hover:bg-white",
+        "interior-card publication-card group flex h-full flex-col rounded-[2rem] border border-neutral-950/10 bg-white/70 p-6 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-vin-red/30 hover:bg-white",
         compact ? "min-h-96" : "min-h-[28rem]",
       )}
     >

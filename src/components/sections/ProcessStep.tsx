@@ -6,7 +6,7 @@ type ProcessStepProps = {
 
 export function ProcessStep({ number, title, description }: ProcessStepProps) {
   return (
-    <article className="group min-h-72 rounded-[2rem] border border-white/10 bg-white/[0.06] p-6 text-cream transition hover:-translate-y-1 hover:bg-white/[0.1]">
+    <article className="interior-card process-card group min-h-72 rounded-[2rem] border border-white/10 bg-white/[0.06] p-6 text-cream transition hover:-translate-y-1 hover:bg-white/[0.1]">
       <div className="flex items-center justify-between">
         <span className="font-serif text-5xl italic text-cream/35">{number}</span>
         <span className="size-3 rounded-full bg-vin-red" aria-hidden="true" />

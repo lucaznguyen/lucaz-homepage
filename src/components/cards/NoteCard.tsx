@@ -12,7 +12,7 @@ export function NoteCard({ note }: NoteCardProps) {
   return (
     <Link
       href={`/notes/${note.slug}`}
-      className="group flex h-full min-h-72 flex-col rounded-[2rem] border border-neutral-950/10 bg-white/70 p-6 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-vin-red/30 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vin-red"
+      className="interior-card note-card group flex h-full min-h-72 flex-col rounded-[2rem] border border-neutral-950/10 bg-white/70 p-6 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-vin-red/30 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vin-red"
     >
       <div className="flex items-center justify-between gap-4 text-xs font-semibold uppercase tracking-[0.18em] text-neutral-500">
         <span>{formatShortDate(note.date)}</span>

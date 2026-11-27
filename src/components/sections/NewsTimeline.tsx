@@ -33,7 +33,7 @@ export function NewsTimeline({ limit, showHeader = true }: NewsTimelineProps) {
           <div className="grid gap-4">
             {items.map((item, index) => {
               const content = (
-                <article className="group grid gap-5 rounded-[2rem] border border-neutral-950/10 bg-white/70 p-5 shadow-soft transition hover:-translate-y-1 hover:border-vin-red/30 hover:bg-white sm:grid-cols-[10rem_1fr] sm:p-6">
+                <article className="interior-card news-card group grid gap-5 rounded-[2rem] border border-neutral-950/10 bg-white/70 p-5 shadow-soft transition hover:-translate-y-1 hover:border-vin-red/30 hover:bg-white sm:grid-cols-[10rem_1fr] sm:p-6">
                   <div className="flex items-center gap-4">
                     <span className="hidden size-8 rounded-full border border-neutral-950/10 bg-cream sm:block" aria-hidden="true" />
                     <div>

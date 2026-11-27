@@ -35,9 +35,10 @@ export function PublicationExplorer() {
           <button
             key={filter}
             type="button"
+            aria-pressed={activeFilter === filter}
             onClick={() => setActiveFilter(filter)}
             className={cn(
-              "rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vin-red",
+              "interior-filter rounded-full border px-4 py-2 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-vin-red",
               activeFilter === filter
                 ? "border-neutral-950 bg-neutral-950 text-white"
                 : "border-neutral-950/10 bg-white/60 text-neutral-700 hover:border-neutral-950 hover:text-neutral-950",

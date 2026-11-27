@@ -12,7 +12,7 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
   const content = (
     <article
       className={cn(
-        "group flex h-full min-h-80 flex-col rounded-[2rem] border border-neutral-950/10 p-6 transition duration-300 hover:-translate-y-1",
+        "interior-card project-card group flex h-full min-h-80 flex-col rounded-[2rem] border border-neutral-950/10 p-6 transition duration-300 hover:-translate-y-1",
         project.status === "Featured"
           ? "bg-neutral-950 text-white shadow-strong"
           : "bg-white/70 text-neutral-950 shadow-soft hover:border-vin-red/30 hover:bg-white",

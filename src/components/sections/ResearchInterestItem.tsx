@@ -9,7 +9,7 @@ type ResearchInterestItemProps = {
 
 export function ResearchInterestItem({ number, title, description, tags }: ResearchInterestItemProps) {
   return (
-    <article className="grid gap-6 border-t border-neutral-950/10 py-8 sm:grid-cols-[8rem_1fr] lg:grid-cols-[10rem_1fr_26rem] lg:gap-10">
+    <article className="research-interest grid gap-6 border-t border-neutral-950/10 py-8 sm:grid-cols-[8rem_1fr] lg:grid-cols-[10rem_1fr_26rem] lg:gap-10">
       <span className="font-serif text-5xl italic text-neutral-300">{number}</span>
       <div>
         <h3 className="text-3xl font-semibold tracking-tight text-neutral-950">{title}</h3>

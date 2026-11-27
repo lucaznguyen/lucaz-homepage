@@ -6,7 +6,7 @@ export function ContactCTA() {
   return (
     <section className="section bg-cream">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-        <div className="relative overflow-hidden rounded-[2.5rem] bg-neutral-950 p-8 text-cream shadow-strong sm:p-10 lg:p-14">
+        <div className="interior-contact-panel relative overflow-hidden rounded-[2.5rem] bg-neutral-950 p-8 text-cream shadow-strong sm:p-10 lg:p-14">
           <div className="absolute inset-0 bg-dark-grid opacity-35" aria-hidden="true" />
           <div className="relative grid gap-10 lg:grid-cols-[1fr_0.75fr] lg:items-end">
             <div>

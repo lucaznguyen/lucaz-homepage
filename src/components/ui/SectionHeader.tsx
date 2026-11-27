@@ -13,7 +13,7 @@ export function SectionHeader({ eyebrow, title, description, action, className }
   return (
     <div
       className={cn(
-        "mx-auto mb-12 flex w-full max-w-7xl flex-col gap-6 px-5 sm:px-8 lg:mb-16 lg:flex-row lg:items-end lg:justify-between lg:px-10",
+        "interior-section-header mx-auto mb-12 flex w-full max-w-7xl flex-col gap-6 px-5 sm:px-8 lg:mb-16 lg:flex-row lg:items-end lg:justify-between lg:px-10",
         className,
       )}
     >

@@ -25,7 +25,7 @@ export default function ContactPage() {
               Reach out for research conversations around trustworthy AI, federated learning, continual learning, and domain generalization.
             </p>
           </div>
-          <div className="rounded-[2rem] border border-neutral-950/10 bg-white/70 p-6 shadow-soft">
+          <div className="interior-card contact-card rounded-[2rem] border border-neutral-950/10 bg-white/70 p-6 shadow-soft">
             <div className="flex items-center gap-3">
               <span className="grid size-12 place-items-center rounded-full bg-vin-red text-white">
                 <Mail className="size-5" aria-hidden="true" />

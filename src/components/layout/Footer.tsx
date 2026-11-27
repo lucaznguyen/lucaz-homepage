@@ -5,7 +5,7 @@ import { SocialLinks } from "@/components/ui/SocialLinks";
 
 export function Footer() {
   return (
-    <footer className="border-t border-neutral-950/10 bg-neutral-950 text-cream">
+    <footer className="interior-footer border-t border-neutral-950/10 bg-neutral-950 text-cream">
       <div className="site-footer-main mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.2fr_0.8fr] lg:px-10 lg:py-20">
         <div className="site-footer-contact">
           <p className="section-label text-cream/60">/ Contact</p>
